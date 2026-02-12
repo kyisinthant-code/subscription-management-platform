@@ -1,8 +1,9 @@
-# SubscriptIQ - B2B SaaS Subscription Management Dashboard
+# SubscriptIQ - Subscription Management Portal
 
 A Nuxt 3 + Vue 3 (Composition API) subscription management dashboard with SSR/SSG, role-based access, mock REST API, and bilingual UI (EN/JA).
 
 ## Features
+
 - Login flow with validation and error handling
 - Role-based access (admin/user)
 - Dashboard with charts and activity feed
@@ -17,6 +18,7 @@ A Nuxt 3 + Vue 3 (Composition API) subscription management dashboard with SSR/SS
 - Mobile-friendly navigation and layouts
 
 ## Tech Stack
+
 - Nuxt 3, Vue 3 (Composition API), TypeScript
 - Pinia for state management
 - Tailwind CSS
@@ -24,6 +26,7 @@ A Nuxt 3 + Vue 3 (Composition API) subscription management dashboard with SSR/SS
 - ApexCharts (client-only)
 
 ## Getting Started
+
 ```bash
 npm install
 npm run dev
@@ -32,16 +35,19 @@ npm run dev
 Open `http://localhost:3000`.
 
 ## Tests
+
 ```bash
 npm run test
 ```
 
 ## Demo Accounts
+
 - Admin: use any email containing `admin` (ex: `admin@acme.com`)
 - User: use any other email
 - Password: any 6+ characters
 
 ## Folder Highlights
+
 - `pages/` routes
 - `server/api/` mock REST endpoints
 - `stores/` Pinia stores (auth + language)
@@ -49,6 +55,7 @@ npm run test
 - `layouts/` default + auth layouts
 
 ## Project Flow
+
 1. User hits `/` and is redirected to `/login` or `/dashboard` based on auth cookie.
 2. Login form validates input, calls `/api/auth/login`, and stores auth cookies.
 3. Auth middleware protects `/dashboard`, `/subscriptions`, and `/admin`.
@@ -58,6 +65,6 @@ npm run test
 7. Language toggle updates locale and persists choice to cookies.
 
 ## Notes
+
 - Subscription data persists in `server/data/subscriptions.json`.
 - Advanced charts render on the client only (SSR-safe).
-# subscription-management-platform
