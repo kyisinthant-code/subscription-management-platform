@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sub-101",
+    "company": "Northwind",
+    "plan": "Enterprise",
+    "status": "Active",
+    "amount": 4800,
+    "seats": 120,
+    "owner": "Erin Watts"
+  },
+  {
+    "id": "sub-102",
+    "company": "Nimbus Labs",
+    "plan": "Scale",
+    "status": "Trial",
+    "amount": 1500,
+    "seats": 45,
+    "owner": "Hiro Tan"
+  },
+  {
+    "id": "sub-103",
+    "company": "Atlas Flow",
+    "plan": "Growth",
+    "status": "Active",
+    "amount": 980,
+    "seats": 18,
+    "owner": "Sam Rios"
+  },
+  {
+    "id": "sub-104",
+    "company": "Helios",
+    "plan": "Scale",
+    "status": "Paused",
+    "amount": 2200,
+    "seats": 60,
+    "owner": "Aya Mori"
+  }
+]
